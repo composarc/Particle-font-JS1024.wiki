@@ -2,6 +2,13 @@
 
 ჩემი რეპოზიტორების ნაწილი ... on physic chemie ski dialect: "трофей возвращаются" ...
 
+STÅЯRWÅRdS (galaxy map; mm)
+
+<img width="672" height="168" alt="image" src="https://github.com/user-attachments/assets/dd7164ff-8587-43f1-89d1-5d6d804bf824" />
+
+
+# lokalt: E:\WEBB_OFFLINE\playground_js_wav
+
 https://aibolem.github.io/waveform-data.js/demo/index.html
 
 <img width="745" height="465" alt="image" src="https://github.com/user-attachments/assets/05cfc495-3b30-43c5-a59a-913e638879c6" />
